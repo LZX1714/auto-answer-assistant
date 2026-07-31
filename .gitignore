@@ -32,3 +32,8 @@ node_modules/
 # --- 由 gitshare 自动添加（敏感文件排除）---
 .env
 .env.example
+
+
+# --- 由 gitshare 自动添加（敏感文件排除）---
+.env
+.env.example
